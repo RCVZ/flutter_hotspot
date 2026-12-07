@@ -1,6 +1,6 @@
 import 'dart:math';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:hotspot/hotspot.dart';
 import 'package:provider/provider.dart';
 
@@ -21,7 +21,7 @@ import 'paint_bounds_builder.dart';
 ///   color: Colors.deepPurple.shade800,
 ///   bodyWidth: min(280.0, MediaQuery.of(context).size.width * 0.8),
 ///   hotspotShapeBorder: crb.ContinuousRectangleBorder(cornerRadius: 12.0),
-///   skrimColor: Colors.black.withOpacity(0.7),
+///   skrimColor: Colors.black.withValues(alpha: 0.7),
 ///   child: child,
 ///   actionBuilder: (_, controller) {
 ///     return Row(
@@ -394,7 +394,7 @@ class HotspotProviderState extends State<HotspotProvider>
                     hotspotBounds: t!,
                     shapeBorder: widget.hotspotShapeBorder,
                     skrimColor: widget.skrimColor ??
-                        Theme.of(context).colorScheme.scrim.withOpacity(0.4),
+                        Theme.of(context).colorScheme.scrim.withValues(alpha: 0.4),
                   ),
                 );
               },

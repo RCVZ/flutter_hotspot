@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'hotspot_provider.dart';
 
@@ -61,7 +61,7 @@ class HotspotActionBuilder extends StatelessWidget {
                     curve: _curve,
                     decoration: BoxDecoration(
                       shape: BoxShape.circle,
-                      color: controller.index == i ? fg : fg?.withOpacity(0.3),
+                      color: controller.index == i ? fg : fg?.withValues(alpha: 0.3),
                     ),
                     height: 6,
                     width: 6,
